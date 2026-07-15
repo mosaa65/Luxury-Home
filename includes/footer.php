@@ -1,0 +1,160 @@
+﻿<?php /* footer.php — نَسَق | نسخة ثابتة لكل الصفحات */ ?>
+
+<footer role="contentinfo" aria-label="تذييل الموقع" class="site-footer">
+    <div class="container">
+        <div class="row gy-4">
+            <!-- هوية نَسَق -->
+            <div class="col-lg-4 col-md-6">
+                <div class="footer-brand">
+                    <div class="before-after-label">
+                        <span>هوية تنفيذية متناسقة</span>
+                        <span>| تفاصيل تصنع الفرق</span>
+                    </div>
+                    <div class="footer-brand-title">نَسَق للمقاولات والتشطيبات</div>
+                    <div class="footer-brand-sub">مقاولات عامة بتفاصيل متناغمة من الفكرة حتى التسليم</div>
+                </div>
+
+                <p class="mb-2">
+                    فريق متخصص في تنفيذ وتشطيب الفلل والواجهات الداخلية والخارجية،
+                    نعتمد في <strong>نَسَق</strong> على منهج واضح يربط بين اختيار المواد،
+                    توزيع الإضاءة، وانسجام الفراغات ليظهر المشروع بصورة متوازنة ومقنعة.
+                </p>
+                <p class="mb-3">
+                    نوثق مراحل العمل ونشاركك صورة دقيقة عن التقدّم، من التصور الأول
+                    حتى النتيجة النهائية التي تعكس ذوقك وأسلوب حياتك.
+                </p>
+
+                <div class="social-icons" aria-label="روابط التواصل الاجتماعي" role="navigation">
+                    <a href="https://www.instagram.com/uq.iy?igsh=MWN6OW9menhwYXJvcw%3D%3D&utm_source=qr" title="إنستغرام" aria-label="إنستغرام"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="https://snapchat.com/t/56G9BoNd" title="سناب شات" aria-label="سناب شات"><i class="fab fa-snapchat-ghost" aria-hidden="true"></i></a>
+                    <a href="https://www.tiktok.com/@uq.iy?_r=1&_t=ZT-95HpupTnI5e" title="تيك توك" aria-label="تيك توك"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <!-- روابط سريعة -->
+            <div class="col-lg-2 col-md-6">
+                <h3 class="footer-title">روابط سريعة</h3>
+                <nav aria-label="روابط سريعة">
+                    <ul class="list-unstyled">
+                        <li><a href="index.php#hero">الصفحة الرئيسية</a></li>
+                        <li><a href="projects.php">مشاريعنا</a></li>
+                        <li><a href="services.php">خدمات التشطيب</a></li>
+                        <li><a href="about.php">من نحن ورؤيتنا</a></li>
+                        <li><a href="contact.php">احجز استشارتك</a></li>
+                        <li><a href="privacy-policy.php">سياسة الخصوصية</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <!-- خدمات المشروع -->
+            <div class="col-lg-3 col-md-6">
+                <h3 class="footer-title">خدمات متخصصة</h3>
+                <ul class="list-unstyled">
+                    <li><a href="services.php#villas">تشطيبات داخلية فاخرة للفلل</a></li>
+                    <li><a href="services.php#rooms">تصميم وتنسيق الغرف</a></li>
+                    <li><a href="services.php#baths">تصميم الحمامات الفاخرة</a></li>
+                    <li><a href="services.php#toilet">تشطيب دورات المياه</a></li>
+                    <li><a href="services.php#halls">تصميم الصالات والاستقبال</a></li>
+                </ul>
+            </div>
+
+
+            <!-- بيانات التواصل -->
+            <div class="col-lg-3 col-md-6">
+                <h3 class="footer-title">تواصل مع فريق نَسَق</h3>
+                <ul class="list-unstyled footer-contact">
+                    <li class="mb-2">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <span> الموقع :المملكة العربية السعودية /الرياض</span>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-phone" aria-hidden="true"></i>
+                        <a href="tel:+966531033314" aria-label="اتصل بنا">+966 53 103 3314</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:mliar.dirr@gmail.com" aria-label="راسلنا">mliar.dirr@gmail.com</a>
+                    </li>
+                    <li class="mb-2">
+                        <i class="fas fa-clock" aria-hidden="true"></i>
+                        <span>مواعيد العمل: 24 :ساعة | جميع أيام الأسبوع </span>
+                    </li>
+                </ul>
+                <p class="footer-note">
+                    استشارة أولية مجانية لدراسة مشروعك وبناء تصور متناسق يلائم ذوقك وميزانيتك.
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-md-start text-center">
+                    <p class="mb-0">
+                        &copy; <?php echo date("Y"); ?> نَسَق للمقاولات والتشطيبات. جميع الحقوق محفوظة.
+                    </p>
+                </div>
+                <div class="col-md-6 text-md-end text-center">
+                    <small>
+                        تم تصميم هذا الموقع ليعكس هوية <strong>نَسَق</strong> في الترتيب والتفاصيل المتقنة.
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- أزرار عائمة: واتساب + المشاريع + رجوع للأعلى -->
+<div class="floating-buttons" aria-hidden="false">
+    <!-- واتساب -->
+    <a class="whatsapp" href="https://wa.me/966531033314" target="_blank" rel="noopener noreferrer"
+       title="تواصل عبر واتساب" aria-label="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+      <!-- إنستغرام -->
+  <a href="https://www.instagram.com/uq.iy?igsh=MWN6OW9menhwYXJvcw%3D%3D&utm_source=qr" class="instagram" aria-label="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+      <!-- سناب شات -->
+  <a href="https://snapchat.com/t/56G9BoNd" class="snapchat" aria-label="Snapchat">
+    <i class="fab fa-snapchat-ghost"></i>
+  </a>
+    <!-- تيك توك -->
+  <a href="https://www.tiktok.com/@uq.iy?_r=1&_t=ZT-95HpupTnI5e" class="tiktok" aria-label="TikTok">
+    <i class="fab fa-tiktok"></i>
+  </a> 
+
+    <!-- زر للمشاريع -->
+    <a class="befor-after" href="projects.php"  rel="noopener noreferrer"
+       title="مشاريعنا" aria-label="مشاريعنا">
+        <i class="fas fa-clone" aria-hidden="true"></i>
+    </a>
+
+    <!-- رجوع للأعلى -->
+    <a class="top-btn" href="#" id="backToTop"
+       title="العودة للأعلى" aria-label="العودة للأعلى">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </a>
+</div>
+
+<!-- سكربتات عامة (مرة واحدة فقط في آخر الموقع) -->
+<script src="assets/js/theme.js" defer></script>
+<script src="assets/js/menu.js" defer></script>
+<script src="assets/js/header-scroll.js" defer></script>
+<script src="assets/js/before-after.js" defer></script>
+
+
+<script src="assets/js/footer.js" defer></script>
+<script src="assets/js/reveal.js" defer></script>
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/pillars.js" defer></script>
+<script src="assets/js/villa-showcase.js" defer></script>
+<script src="assets/js/signature-showcase.js" defer></script>
+<script src="assets/js/services-quick.js" defer></script>
+<script src="assets/js/projects-strip.js" defer></script>
+
+
+<?php echo $pageExtraJs ?? ''; ?>
+
+</body>
+</html>
+
