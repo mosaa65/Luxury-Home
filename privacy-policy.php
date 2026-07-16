@@ -1,7 +1,7 @@
-﻿<?php
-// صفحة سياسة الخصوصية - نَسَق للمقاولات والتشطيبات
+<?php
+// صفحة سياسة الخصوصية - Luxury Home | الرياض
 
-$pageTitle    = "سياسة الخصوصية - نَسَق للمقاولات والتشطيبات";
+$pageTitle    = "سياسة الخصوصية - Luxury Home | الرياض";
 $pageExtraCss = '<link rel="stylesheet" href="assets/css/about.css">';
 $pageExtraJs  = '';
 include 'includes/header.php';
@@ -12,9 +12,9 @@ include 'includes/header.php';
     <div class="section-wrapper">
         <div class="about-hero-content">
             <span class="hero-badge">🔒 سياسة الخصوصية</span>
-            <h1 class="hero-title">سياسة الخصوصية لموقع نَسَق للمقاولات والتشطيبات</h1>
+            <h1 class="hero-title">سياسة الخصوصية لموقع Luxury Home | الرياض</h1>
             <p class="hero-description">
-                نحرص في <strong>نَسَق للمقاولات والتشطيبات</strong> على حماية خصوصيتك وبياناتك الشخصية،
+                نحرص في <strong>Luxury Home | الرياض</strong> على حماية خصوصيتك وبياناتك الشخصية،
                 ونلتزم باستخدامها فقط للأغراض المشروعة المرتبطة بخدمات المقاولات والتشطيبات
                 التي نقدمها في المملكة العربية السعودية.
             </p>
@@ -260,7 +260,7 @@ include 'includes/header.php';
             <ul class="policy-list">
                 <li><strong>الهاتف:</strong> <a href="tel:+966531033314">+966 53 103 3314</a></li>
                 <li><strong>واتساب:</strong> <a href="https://wa.me/966531033314" target="_blank" rel="noopener">+966 53 103 3314</a></li>
-                <li><strong>البريد الإلكتروني:</strong> <a href="mailto:mliar.dirr@gmail.com">mliar.dirr@gmail.com</a></li>
+                <li><strong>البريد الإلكتروني:</strong> <a href="mailto:apq.riyadh@gmail.com">apq.riyadh@gmail.com</a></li>
             </ul>
             <p style="margin-top:10px;font-size:0.9rem;">
                 تاريخ آخر تحديث: <?php echo date('Y-m-d'); ?>

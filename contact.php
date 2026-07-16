@@ -1,5 +1,5 @@
-﻿<?php
-$pageTitle = "تواصل معنا - نَسَق للمقاولات والتشطيبات";
+<?php
+$pageTitle = "تواصل معنا - Luxury Home | الرياض";
 $pageExtraCss = '<link rel="stylesheet" href="assets/css/contact.css">';
 $pageExtraJs = '<script src="assets/js/contact.js" defer></script>';
 include 'includes/header.php';
@@ -42,7 +42,7 @@ include 'includes/header.php';
                         </div>
                     </a>
 
-                    <a href="mailto:mliar.dirr@gmail.com" class="contact-card">
+                    <a href="mailto:apq.riyadh@gmail.com" class="contact-card">
                         <div class="card-icon email-icon">
                             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
@@ -51,7 +51,7 @@ include 'includes/header.php';
                         </div>
                         <div class="card-content">
                             <h3 class="card-title">البريد الإلكتروني</h3>
-                            <p class="card-value">mliar.dirr@gmail.com</p>
+                            <p class="card-value">apq.riyadh@gmail.com</p>
                             <span class="card-hint">اضغط لإرسال بريد</span>
                         </div>
                     </a>

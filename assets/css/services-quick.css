@@ -24,9 +24,9 @@
     font-size: 10px;
     text-transform: uppercase;
     letter-spacing: 1.6px;
-    border: 1px solid rgba(214, 180, 108, 0.4);
-    color: var(--gold, #d6b46c);
-    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid var(--maroon);
+    color: var(--maroon);
+    background: var(--maroon-soft);
     backdrop-filter: blur(10px);
 }
 
@@ -71,7 +71,7 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at top, rgba(214,180,108,0.09), transparent);
+    background: radial-gradient(circle at top, rgba(123,45,59,0.15), transparent);
     opacity: 0;
     transition: opacity 0.35s ease;
     pointer-events: none;
@@ -86,8 +86,8 @@
 /* هوفر */
 .service-card:hover {
     transform: translateY(-4px);
-    box-shadow: var(--shadow-soft);
-    border-color: var(--gold);
+    box-shadow: 0 10px 30px var(--maroon-glow);
+    border-color: var(--maroon);
 }
 
 .service-card:hover::after {
@@ -99,14 +99,14 @@
     font-size: 10px;
     padding: 3px 8px;
     border-radius: 999px;
-    border: 1px solid rgba(214,180,108,0.36);
-    color: var(--gold);
+    border: 1px solid var(--maroon);
+    color: var(--maroon);
     display: inline-flex;
     align-items: center;
     gap: 4px;
     margin-top: 6px;
     margin-bottom: 4px;
-    background: rgba(0,0,0,0.02);
+    background: var(--maroon-soft);
 }
 
 .service-label::before {
@@ -114,12 +114,12 @@
     width: 6px;
     height: 6px;
     border-radius: 999px;
-    background: var(--gold);
-    box-shadow: 0 0 6px rgba(214,180,108,0.65);
+    background: var(--maroon);
+    box-shadow: 0 0 6px var(--maroon-glow);
 }
 
 .service-quick-title {
-    color:#d6b46c;
+    color: var(--maroon);
     margin-bottom: 4px;
     font-weight: 600;
     font-size: 1.5rem;
@@ -166,14 +166,14 @@
     width: 30px;     /* أكبر */
     height: 30px;    /* أكبر */
     border-radius: 999px;
-    border: 1px solid var(--gold);
+    border: 1px solid var(--maroon);
     background: rgba(0,0,0,0.36);
     backdrop-filter: blur(6px);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 14px; /* أكبر */
-    color: var(--gold);
+    color: var(--maroon);
     cursor: pointer;
     transition: all 0.25s ease;
     z-index: 5;
@@ -191,7 +191,7 @@
 }
 
 .slider-nav:hover {
-    background: rgba(214,180,108,0.16);
+    background: var(--maroon-soft);
 }
 
 /* نقاط المؤشر */
@@ -218,12 +218,12 @@
 
 .slider-dots button.is-active {
     width: 14px;
-    background: var(--gold);
+    background: var(--maroon);
 }
 
 /* الوضع الداكن */
 html[data-theme="dark"] .service-card {
-    background: rgba(8,10,15,0.98);
+    background: var(--bg-elevated);
 }
 
 /* موبايل */

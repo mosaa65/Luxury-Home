@@ -1,4 +1,4 @@
-﻿<section class="hero services-hero-slider" id="hero">
+<section class="hero services-hero-slider" id="hero">
     <div class="hero-bg">
         <div class="hero-slide active" style="background-image:url('assets/img/IMG_0242.jpg');"></div>
         <div class="hero-slide" style="background-image:url('assets/img/IMG_0333[1].jpg');"></div>
@@ -10,16 +10,16 @@
 
     <div class="hero-content">
         <div class="hero-kicker">
-            مقاولات عامة · تشطيبات داخلية وخارجية · هوية تنفيذية متناغمة
+            مقاولات عامة · تشطيبات فاخرة · تصميم معماري استثنائي
         </div>
 
         <h1 class="hero-title">
-            نصوغ المساحات بهوية <span class="brand-word">نَسَق</span><br>
-            حيث يلتقي <span>التناغم</span> مع دقة التنفيذ.
+            نُحوّل المساحات إلى تُحف معمارية<br>
+            بلمسة <span class="brand-word">Luxury Home</span> الاستثنائية
         </h1>
 
         <p class="hero-subtitle">
-            حلول متكاملة من التخطيط إلى التسليم، بخامات مختارة وتفاصيل مترابطة تمنح كل مشروع حضوراً واضحاً ومتوازناً.
+            حيث تلتقي الرؤية الهندسية بالذائقة الراقية، نبني لك مساحات تنبض بالفخامة وتخلد الجمال في كل تفصيلة.
         </p>
 
         <div class="hero-actions">
@@ -28,9 +28,9 @@
         </div>
 
         <div class="hero-badges">
-            <span>تنفيذ بإشراف هندسي</span>
-            <span>تناغم بصري مدروس</span>
-            <span>التزام بالمواعيد والجودة</span>
+            <span>إشراف هندسي متقن</span>
+            <span>خامات استثنائية الجودة</span>
+            <span>التزام بالمواعيد والكمال</span>
         </div>
     </div>
 </section>

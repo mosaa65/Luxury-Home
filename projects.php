@@ -1,12 +1,12 @@
-﻿<?php
-$pageTitle = "مشاريعنا - نَسَق للمقاولات والتشطيبات";
+<?php
+$pageTitle = "مشاريعنا - Luxury Home | الرياض";
 $pageDescription = "استعرض معرض مشاريعنا المتميزة: تشطيبات فلل فاخرة، غرف نوم عصرية، حمامات راقية، ممرات أنيقة، أسطح، ومشاريع قبل وبعد. نفخر بتقديم أعمال احترافية تعكس الجودة والإبداع.";
 $pageExtraCss = '<link rel="stylesheet" href="assets/css/projects.css">';
 $pageExtraJs = '<script src="assets/js/projects.js" defer></script>';
 
 // تحديد الصورة المميزة للمشاركة
-$pageOgImage = "https://nasq.gt.tc/assets/project_img/fela_imag/1/1.jpg";
-$pageOgImageAlt = "معرض مشاريع نَسَق - تشطيبات فاخرة";
+$pageOgImage = "assets/project_img/fela_imag/1/1.jpg";
+$pageOgImageAlt = "معرض مشاريع Luxury Home - تشطيبات فاخرة";
 
 include 'includes/header.php';
 
@@ -217,15 +217,15 @@ foreach ($projects as $project) {
             'contentUrl' => 'https://nasq.gt.tc/' . $image,
             'license' => 'https://nasq.gt.tc/privacy-policy.php',
             'acquireLicensePage' => 'https://nasq.gt.tc/contact.php',
-            'creditText' => 'نَسَق للمقاولات والتشطيبات',
+            'creditText' => 'Luxury Home | الرياض',
             'creator' => [
                 '@type' => 'Organization',
-                'name' => 'نَسَق للمقاولات والتشطيبات',
+                'name' => 'Luxury Home | الرياض',
                 'url' => 'https://nasq.gt.tc'
             ],
             'copyrightHolder' => [
                 '@type' => 'Organization',
-                'name' => 'نَسَق للمقاولات والتشطيبات'
+                'name' => 'Luxury Home | الرياض'
             ]
         ];
         $imageCounter++;
@@ -236,17 +236,17 @@ $gallerySchema = [
     '@context' => 'https://schema.org',
     '@type' => 'ImageGallery',
     '@id' => 'https://nasq.gt.tc/projects.php#gallery',
-    'name' => 'معرض مشاريع نَسَق للمقاولات والتشطيبات',
+    'name' => 'معرض مشاريع Luxury Home | الرياض',
     'description' => $pageDescription,
     'url' => 'https://nasq.gt.tc/projects.php',
     'numberOfItems' => count($schemaImages),
     'publisher' => [
         '@type' => 'Organization',
-        'name' => 'نَسَق للمقاولات والتشطيبات',
+        'name' => 'Luxury Home | الرياض',
         'url' => 'https://nasq.gt.tc',
         'logo' => [
             '@type' => 'ImageObject',
-            'url' => 'https://nasq.gt.tc/assets/favicon.png'
+            'url' => 'assets/favicon.png'
         ]
     ],
     'image' => array_slice($schemaImages, 0, 50) // حد أقصى 50 صورة للأداء
@@ -330,7 +330,7 @@ $breadcrumbSchema = [
                         <?php if (!empty($project['images'])): ?>
                             <?php 
                             // إنشاء alt وصفي للصورة
-                            $altText = $project['title'] . ' - ' . $project['category'] . ' - نَسَق للمقاولات والتشطيبات';
+                            $altText = $project['title'] . ' - ' . $project['category'] . ' - Luxury Home | الرياض';
                             $titleText = $project['title'] . ' | تشطيبات فاخرة';
                             ?>
                             <img 

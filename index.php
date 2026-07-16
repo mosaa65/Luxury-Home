@@ -1,5 +1,5 @@
-﻿<?php
-$pageTitle = "نَسَق للمقاولات والتشطيبات";
+<?php
+$pageTitle = "Luxury Home | الرياض";
 $pageExtraJs = '';
 
 include 'includes/header.php';

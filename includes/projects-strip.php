@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 $stripProjects = [
     // ... (Keep your array data exactly as it was, no changes needed here) ...
     // ============= فلل (واجهة) =============
@@ -81,7 +81,7 @@ $stripProjects = [
         <div class="projects-strip-header">
             <span class="strip-eyebrow">لمحات حية من مشاريعنا</span>
             
-            <h2 class="strip-section-title">تحولات التنفيذ بلمسة نَسَق</h2>
+            <h2 class="strip-section-title">تحولات التنفيذ بلمسة Luxury Home</h2>
             
             <p class="strip-section-subtitle">
                 مجموعة مختارة من المشاريع المنفذة، تبرز أسلوبنا في التشطيب، توزيع الإضاءة،

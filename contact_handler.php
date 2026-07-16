@@ -1,4 +1,4 @@
-﻿<?php
+<?php
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     header('Location: contact.php');
     exit;
@@ -21,8 +21,8 @@ $email   = htmlspecialchars($email, ENT_QUOTES, 'UTF-8');
 $service = htmlspecialchars($service, ENT_QUOTES, 'UTF-8');
 $message = htmlspecialchars($message, ENT_QUOTES, 'UTF-8');
 
-$to      = "mliar.dirr@gmail.com"; // عدّلها
-$subject = "طلب تواصل جديد من موقع نَسَق";
+$to      = "apq.riyadh@gmail.com";
+$subject = "طلب تواصل جديد من موقع Luxury Home";
 $body    = "الاسم: {$name}\n"
          . "رقم الجوال: {$phone}\n"
          . "البريد: {$email}\n"

@@ -71,7 +71,7 @@
 }
 
 .services-hero-slider .hero-title span {
-    color: var(--gold);
+    color: var(--maroon);
 }
 
 .services-hero-slider .hero-subtitle {
@@ -95,15 +95,15 @@
     flex-wrap: wrap;
     gap: 8px;
     font-size: 9px;
-    color: var(--gold);
+    color: var(--maroon);
     animation: fadeInUp 0.6s ease 0.4s backwards;
 }
 
 .services-hero-slider .hero-badges span {
     padding: 4px 10px;
     border-radius: 999px;
-    border: 1px solid rgba(214, 180, 108, 0.32);
-    background: rgba(5, 8, 16, 0.9);
+    border: 1px solid var(--maroon);
+    background: var(--maroon-soft);
     backdrop-filter: blur(4px);
 }
 
@@ -145,8 +145,8 @@
 
 .service-item:hover {
     transform: translateY(-8px) scale(1.02);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
-    border-color: var(--gold);
+    box-shadow: 0 20px 40px var(--maroon-glow);
+    border-color: var(--maroon);
 }
 
 
@@ -192,7 +192,7 @@
 }
 
 .view-gallery-btn {
-    background: var(--gold);
+    background: var(--maroon);
     color: #fff;
     border: none;
     padding: 12px 28px;

@@ -43,14 +43,14 @@
     content: "";
     position: absolute;
     inset: 0;
-    background: var(--gold-soft);
+    background: var(--maroon-soft);
     opacity: 0;
     transition: opacity 0.3s ease;
 }
 
 .filter-btn:hover {
-    border-color: var(--gold);
-    color: var(--gold);
+    border-color: var(--maroon);
+    color: var(--maroon);
     transform: translateY(-2px);
 }
 
@@ -59,10 +59,10 @@
 }
 
 .filter-btn.active {
-    background: var(--gold);
-    border-color: var(--gold);
+    background: var(--maroon);
+    border-color: var(--maroon);
     color: #fff;
-    box-shadow: 0 4px 12px rgba(214, 180, 108, 0.3);
+    box-shadow: 0 4px 12px var(--maroon-glow);
 }
 
 .filter-btn.active::before {
@@ -140,7 +140,7 @@
 .project-card:hover {
     transform: translateY(-8px);
     box-shadow: var(--shadow-hover);
-    border-color: var(--gold);
+    border-color: var(--maroon);
 }
 
 .project-card.hidden {
@@ -215,7 +215,7 @@
 }
 
 .project-category {
-    background: var(--gold);
+    background: var(--maroon);
     color: #fff;
     padding: 6px 14px;
     border-radius: 999px;
@@ -245,9 +245,9 @@
     gap: 6px;
     padding: 8px 14px;
     background: rgba(255, 255, 255, 0.15);
-    border: 1px solid rgba(214, 180, 108, 0.3);
+    border: 1px solid rgba(123, 45, 59, 0.4);
     border-radius: 999px;
-    color: var(--gold);
+    color: var(--maroon);
     font-size: 11px;
     font-weight: 600;
     cursor: pointer;
@@ -261,11 +261,11 @@
 }
 
 .view-project-btn:hover {
-    background: var(--gold);
+    background: var(--maroon);
     color: #fff;
-    border-color: var(--gold);
+    border-color: var(--maroon);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(214, 180, 108, 0.5);
+    box-shadow: 0 6px 20px var(--maroon-glow);
 }
 
 .view-project-btn svg {
@@ -293,13 +293,13 @@
 .project-title {
     font-size: 1.3rem;
     font-weight: 700;
-    color: var(--gold);
+    color: var(--maroon);
     margin-bottom: 10px;
     transition: color 0.3s ease;
 }
 
 .project-card:hover .project-title {
-    color: #c39e57;
+    color: var(--maroon-dark);
 }
 
 .project-description {

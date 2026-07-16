@@ -22,18 +22,18 @@
 :root {
   /* ألوان الفوتر في الوضع الفاتح */
   --footer-bg-light:
-    radial-gradient(circle at top left, rgba(214,180,108,0.10), transparent),
-    radial-gradient(circle at top right, rgba(148,163,253,0.10), transparent),
-    linear-gradient(to bottom, #ffffff, #f5f5f7);
+    radial-gradient(circle at top left, rgba(123,45,59,0.08), transparent),
+    radial-gradient(circle at top right, rgba(214,180,108,0.06), transparent),
+    linear-gradient(to bottom, #ffffff, #f7f5f5);
   --footer-text-light: #111827;
   --footer-link-light: #111827;
-  --footer-link-hover-light: #d6b46c;
+  --footer-link-hover-light: #7B2D3B;
 
   /* ألوان الفوتر في الوضع الداكن */
   --footer-bg-dark:
-    radial-gradient(circle at top left, rgba(214,180,108,0.12), transparent),
-    radial-gradient(circle at top right, rgba(15,23,42,0.16), transparent),
-    linear-gradient(to bottom, #05070a, #0b0f16);
+    radial-gradient(circle at top left, rgba(123,45,59,0.18), transparent),
+    radial-gradient(circle at top right, rgba(214,180,108,0.08), transparent),
+    linear-gradient(to bottom, #070506, #12090b);
   --footer-text-dark: #e5e7eb;
   --footer-link-dark: rgba(243,244,246,0.9);
   --footer-link-hover-dark: #d6b46c;
@@ -72,7 +72,7 @@
   background: linear-gradient(
     to left,
     transparent,
-    rgba(214,180,108,0.9),
+    rgba(123,45,59,0.95),
     transparent
   );
   opacity: 0.9;
@@ -267,10 +267,10 @@ html[data-theme="light"] .footer-note {
 }
 
 .social-icons a:hover {
-  background: var(--gold-color);
-  color: #020817;
+  background: var(--maroon);
+  color: #ffffff;
   transform: translateY(-3px);
-  box-shadow: 0 10px 26px rgba(214,180,108,0.5);
+  box-shadow: 0 10px 26px var(--maroon-glow);
 }
 
 html[data-theme="light"] .social-icons a {
@@ -340,13 +340,8 @@ html[data-theme="light"] .footer-bottom {
 /* زر لمعرض قبل/بعد (زر المشاريع "قبل & بعد") */
 .floating-buttons .befor-after {
   background: transparent;
-  border: 1px solid rgba(214,180,108,0.75);
-  color: var(--gold-color);
-}
-.floating-buttons .snapchat {
-  background: #FFFC00 !important;    /* لون السناب الرسمي */
-  color: #000 !important;
-  border: 1px solid #e4d900 !important;
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
 }
 /* زر إنستغرام – التدرج الرسمي */
 .floating-buttons .instagram {
@@ -367,8 +362,8 @@ html[data-theme="light"] .footer-bottom {
 /* زر العودة للأعلى */
 .floating-buttons .top-btn {
   background: transparent;
-  border: 1px solid rgba(214,180,108,0.75);
-  color: var(--gold-color);
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
   opacity: 0;
   transform: translateY(10px);
   font-size: 1rem;

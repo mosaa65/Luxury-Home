@@ -37,9 +37,9 @@
   font-size: 11px;
   letter-spacing: 1.2px;
   text-transform: uppercase;
-  border: 1px solid rgba(214, 180, 108, 0.5);
-  color: var(--gold, #d6b46c);
-  background: rgba(15, 23, 42, 0.94);
+  border: 1px solid var(--maroon);
+  color: var(--maroon);
+  background: var(--maroon-soft);
   backdrop-filter: blur(12px);
 }
 
@@ -47,8 +47,7 @@
   margin: 16px 0 10px;
   font-size: 1.9rem;
   font-weight: 700;
-  color: var(--gold, #d6b46c);
-
+  color: var(--maroon);
 }
 
 .ba-subtitle {
@@ -80,8 +79,8 @@
 
 .ba-card:hover {
   transform: translateY(-4px);
-  border-color: var(--gold, #d6b46c);
-  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.55);
+  border-color: var(--maroon);
+  box-shadow: 0 24px 70px var(--maroon-glow);
 }
 
 /* صورة المشروع */
@@ -130,8 +129,8 @@
 }
 
 .ba-state-pill-seg.is-active {
-  background: var(--gold, #d6b46c);
-  color: #0f172a;
+  background: var(--maroon);
+  color: #fff;
   opacity: 1;
   transform: translateY(-0.5px);
 }
@@ -156,9 +155,9 @@
 }
 
 .ba-switch:hover {
-  background: var(--gold, #d6b46c);
-  border-color: var(--gold, #d6b46c);
-  color: #0f172a;
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: #fff;
   transform: translateY(-1px);
 }
 
@@ -170,7 +169,7 @@
 .ba-project-title {
   font-size: 1.02rem;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--maroon);
   margin-bottom: 4px;
 }
 
@@ -282,9 +281,9 @@
 }
 
 .ba-lb-arrow:hover {
-  background: var(--gold, #d6b46c);
-  border-color: var(--gold, #d6b46c);
-  color: #0f172a;
+  background: var(--maroon);
+  border-color: var(--maroon);
+  color: #fff;
   transform: translateY(-50%) translateY(-1px);
 }
 

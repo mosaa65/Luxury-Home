@@ -15,7 +15,7 @@
   padding: 10px 10px 12px;
   border-radius: 22px;
   background:
-    radial-gradient(circle at top, var(--gold-soft), transparent),
+    radial-gradient(circle at top, var(--maroon-soft), transparent),
     var(--bg-elevated);
   border: 1px solid var(--border-soft);
   box-shadow: var(--shadow-soft);
@@ -35,7 +35,7 @@
 /* عنوان صغير */
 .villa-label {
   font-size: 11px;
-  color: var(--gold);
+  color: var(--maroon);
   font-weight: 600;
   margin-bottom: 6px;
 }
@@ -80,15 +80,15 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  border: 1px solid rgba(194, 153, 45, 0.9);
+  border: 1px solid var(--maroon);
   background: transparent;
-  color: var(--gold);
+  color: var(--maroon);
   font-size: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+  box-shadow: 0 4px 12px rgba(123, 45, 59, 0.15);
   transition: all 0.2s ease;
 }
 
@@ -96,14 +96,14 @@
 .villa-img-next { right: 6px; }
 
 .villa-img-arrow:hover {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #111827;
+  background: var(--maroon);
+  color: #fff;
   transform: translateY(-50%) scale(1.06);
 }
 
 .villa-img-arrow:active {
   transform: translateY(-50%) scale(0.9);
-  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.4);
+  box-shadow: 0 2px 6px rgba(123, 45, 59, 0.3);
 }
 
 /* التاج (اللي يكتب مثلاً: فلل، قبل/بعد، ممرات...) */
@@ -116,19 +116,20 @@
   padding: 4px 10px;
   font-size: 9px;
   border-radius: 999px;
-  background: rgba(214, 180, 108, 0.5);
-  border: 1px solid rgba(194, 153, 45, 0.85);
+  background: var(--maroon-soft);
+  color: var(--maroon);
+  border: 1px solid var(--maroon);
   display: inline-flex;
   align-items: center;
   gap: 4px;
   backdrop-filter: blur(6px);
 }
 
-/* تاج خاص لبطاقات قبل/بعد – بنفس ستايل الموقع (ذهبي بدل الأصفر الفاقع) */
+/* تاج خاص لبطاقات قبل/بعد – بنفس ستايل الموقع (عنابي) */
 .villa-tag-beforeafter {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #111827;
-  border-color: rgba(194, 153, 45, 0.95);
+  background: var(--maroon);
+  color: #fff;
+  border-color: var(--maroon-dark);
 }
 
 /* نص الوصف */
@@ -146,7 +147,7 @@
 
 .villa-card:hover {
   box-shadow: var(--shadow-hover);
-  border-color: rgba(214, 180, 108, 0.6);
+  border-color: var(--maroon);
 }
 
 /* نضمن أن الغلاف نسبي لأزرار التمرير */
@@ -169,16 +170,16 @@
   width: 38px;
   height: 38px;
   border-radius: 999px;
-  border: 1px solid rgba(194, 153, 45, 0.9);
+  border: 1px solid var(--maroon);
   background: transparent; /* شفافة */
-  color: var(--gold);      /* السهم بلون الموقع */
+  color: var(--maroon);      /* السهم بلون الموقع */
   font-size: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   transition: all var(--transition);
-  box-shadow: 0 8px 18px rgba(194, 153, 45, 0.35);
+  box-shadow: 0 8px 18px var(--maroon-glow);
 }
 
 /* زر السابق يسار – زر التالي يمين */
@@ -200,7 +201,7 @@
   white-space: nowrap;
   font-size: 9px;
   top: -18px;
-  color: var(--gold);
+  color: var(--maroon);
 }
 
 #prevCards::after {
@@ -217,9 +218,9 @@
 
 /* هوفر الأزرار الكبيرة */
 .villa-nav-btn:hover {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #111827;
-  box-shadow: 0 10px 24px rgba(194, 153, 45, 0.6);
+  background: var(--maroon);
+  color: #fff;
+  box-shadow: 0 10px 24px var(--maroon-glow);
 }
 
 /* حركة بسيطة عند الضغط (إلغاء / اقلب) */
@@ -300,24 +301,24 @@
   top: 18px;
   right: 24px;
   z-index: 2;
-  border: 1px solid rgba(194, 153, 45, 0.9);
+  border: 1px solid var(--maroon);
   background: transparent;
   border-radius: 999px;
   width: 32px;
   height: 32px;
   font-size: 18px;
   cursor: pointer;
-  color: var(--gold);
+  color: var(--maroon);
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 6px 14px var(--maroon-glow);
   transition: all 0.2s ease;
 }
 
 .villa-lightbox-close:hover {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #111827;
+  background: var(--maroon);
+  color: #fff;
 }
 
 .villa-lightbox-close:active {
@@ -334,15 +335,15 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  border: 1px solid rgba(194, 153, 45, 0.9);
+  border: 1px solid var(--maroon);
   background: transparent;
   cursor: pointer;
   font-size: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--gold);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.45);
+  color: var(--maroon);
+  box-shadow: 0 8px 18px var(--maroon-glow);
   transition: all 0.2s ease;
 }
 
@@ -350,8 +351,8 @@
 .villa-lightbox-next { right: 30px; }
 
 .villa-lightbox-nav:hover {
-  background: linear-gradient(135deg, var(--gold-soft), var(--gold));
-  color: #111827;
+  background: var(--maroon);
+  color: #fff;
 }
 
 .villa-lightbox-nav:active {

@@ -1,5 +1,5 @@
-﻿<?php
-$pageTitle = "عملاؤنا - نَسَق للمقاولات والتشطيبات";
+<?php
+$pageTitle = "عملاؤنا - Luxury Home | الرياض";
 include 'includes/header.php';
 ?>
 
@@ -13,7 +13,7 @@ include 'includes/header.php';
 
         <div class="testimonials">
             <div class="testimonial">
-                "التعاون مع فريق نَسَق كان مريحاً وواضحاً، والنتائج النهائية عكست احترافية عالية وتنظيماً دقيقاً."
+                "التعاون مع فريق Luxury Home كان مريحاً وواضحاً، والنتائج النهائية عكست احترافية عالية وتنظيماً دقيقاً."
                 <br><span>عميل سكني</span>
             </div>
             <div class="testimonial">

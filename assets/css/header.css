@@ -100,8 +100,8 @@ html[data-theme="dark"] .site-header {
 }
 
 .nav-desktop a:hover {
-  color: var(--gold);
-  background: var(--gold-soft);
+  color: var(--maroon);
+  background: var(--maroon-soft);
 }
 
 /* =====================================
@@ -128,7 +128,8 @@ html[data-theme="dark"] .site-header {
 }
 
 .theme-toggle-btn:hover {
-  background: var(--gold-soft);
+  background: var(--maroon-soft);
+  color: var(--maroon);
   transform: translateY(-1px);
 }
 
@@ -222,8 +223,8 @@ html[data-theme="dark"] .nav-mobile {
 }
 
 .nav-mobile a:hover {
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--maroon-soft);
+  color: var(--maroon);
   transform: translateX(3px);
 }
 

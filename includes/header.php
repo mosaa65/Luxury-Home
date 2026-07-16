@@ -1,8 +1,8 @@
-﻿<?php
-if (!isset($pageTitle))       $pageTitle       = "نَسَق للمقاولات والتشطيبات";
-if (!isset($pageDescription)) $pageDescription = "نَسَق للمقاولات والتشطيبات: نقدم خدمات المقاولات العامة، التشطيبات، التصميم المعماري، الترميم، والتنفيذ بإشراف هندسي دقيق وهوية بصرية متناغمة في المملكة العربية السعودية.";
-if (!isset($pageOgImage))     $pageOgImage     = "https://nasq.gt.tc/favicon.png";
-if (!isset($pageOgImageAlt))  $pageOgImageAlt  = "نَسَق للمقاولات والتشطيبات";
+<?php
+if (!isset($pageTitle))       $pageTitle       = "Luxury Home | الرياض";
+if (!isset($pageDescription)) $pageDescription = "Luxury Home | الرياض — نُعيد تعريف الفخامة في عالم المقاولات والتشطيبات. حلول معمارية متكاملة من التصميم حتى التسليم، بخامات استثنائية وإشراف هندسي دقيق في قلب المملكة العربية السعودية.";
+if (!isset($pageOgImage))     $pageOgImage     = "assets/favicon.png";
+if (!isset($pageOgImageAlt))  $pageOgImageAlt  = "Luxury Home | الرياض — مقاولات وتشطيبات فاخرة";
 if (!isset($pageExtraCss))    $pageExtraCss    = "";
 if (!isset($pageExtraJs))     $pageExtraJs     = "";
 ?>
@@ -13,7 +13,7 @@ if (!isset($pageExtraJs))     $pageExtraJs     = "";
 
     <!-- عنوان الصفحة + اسم الشركة لنتائج البحث -->
     <title>
-        <?php echo htmlspecialchars($pageTitle) . ' | نَسَق للمقاولات والتشطيبات'; ?>
+        <?php echo htmlspecialchars($pageTitle) . ' | Luxury Home'; ?>
     </title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -41,7 +41,7 @@ if (!isset($pageExtraJs))     $pageExtraJs     = "";
     <meta property="og:image:height" content="630">
     <meta property="og:url" content="https://nasq.gt.tc<?php echo htmlspecialchars(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)); ?>">
     <meta property="og:locale" content="ar_SA">
-    <meta property="og:site_name" content="نَسَق للمقاولات والتشطيبات">
+    <meta property="og:site_name" content="Luxury Home | الرياض">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
@@ -81,10 +81,10 @@ if (!isset($pageExtraJs))     $pageExtraJs     = "";
         <!-- شعار الموقع -->
         <div class="logo">
             <a href="index.php">
-                <img src="assets/favicon.png" alt="شعار نَسَق" class="logo-img">
+                <img src="assets/favicon.png" alt="شعار Luxury Home" class="logo-img">
                 <div class="logo-text">
-                    <div class="logo-text-main">نَسَق</div>
-                    <div class="logo-text-sub">مقاولات وتشطيبات بتنفيذ متقن</div>
+                    <div class="logo-text-main">Luxury Home</div>
+                    <div class="logo-text-sub">فخامة التشطيب في كل تفصيلة</div>
                 </div>
             </a>
         </div>

@@ -5,23 +5,29 @@
 /* 🎨 الألوان العامة */
 :root {
   /* خلفيات */
-  --bg: #f5f6f8;
-  --bg-alt: #eef0f3;
+  --bg: #fcf9fa;
+  --bg-alt: #f5ebeb;
   --bg-elevated: #ffffff;
 
   /* النصوص */
-  --text: #0f172a;
-  --text-soft: #4b5563;
-  --text-light: #9ca3af;
+  --text: #1a0f11;
+  --text-soft: #5c4b4e;
+  --text-light: #9c8a8d;
 
   /* ألوان الهوية */
   --gold: #d6b46c;
   --gold-soft: rgba(214, 180, 108, 0.16);
 
+  /* العنابي — اللون المكمّل الفاخر */
+  --maroon: #7B2D3B;
+  --maroon-soft: rgba(123, 45, 59, 0.12);
+  --maroon-dark: #5E2230;
+  --maroon-glow: rgba(123, 45, 59, 0.35);
+
   /* الحدود والظلال */
-  --border-soft: rgba(15, 23, 42, 0.12);
-  --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.06);
-  --shadow-hover: 0 14px 40px rgba(15, 23, 42, 0.12);
+  --border-soft: rgba(123, 45, 59, 0.08);
+  --shadow-soft: 0 8px 24px rgba(123, 45, 59, 0.04);
+  --shadow-hover: 0 14px 40px rgba(123, 45, 59, 0.10);
 
   /* متغيرات عامة */
   --radius-sm: 10px;
@@ -38,17 +44,17 @@
 
 /* 🎨 الثيم الداكن */
 [data-theme="dark"] {
-  --bg: #0f1115;
-  --bg-alt: #181b20;
-  --bg-elevated: #1e2127;
+  --bg: #110809; /* أسود عنابي ملكي عميق جداً */
+  --bg-alt: #1a0e10; /* خلفية بديلة عنابية داكنة */
+  --bg-elevated: #241417; /* بطاقات وعناصر مرتفعة بلون عنابي فاخر */
 
-  --text: #e5e7eb;
-  --text-soft: #9ca3af;
-  --text-light: #6b7280;
+  --text: #f5ebeb;
+  --text-soft: #bfaeb1;
+  --text-light: #7a686b;
 
-  --border-soft: rgba(255, 255, 255, 0.08);
-  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.4);
-  --shadow-hover: 0 14px 40px rgba(0, 0, 0, 0.6);
+  --border-soft: rgba(214, 180, 108, 0.15);
+  --shadow-soft: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-hover: 0 14px 40px rgba(0, 0, 0, 0.7);
 }
 
 /* =========================================================
@@ -118,7 +124,7 @@ p {
   font-weight: 700;
   text-align: center;
   margin-bottom: 8px;
-  color: rgba(214,180,108,0.65);
+  color: var(--maroon);
 }
 
 .section-subtitle {
@@ -183,13 +189,15 @@ section {
 
 .btn-outline {
   background: transparent;
-  border-color: var(--gold);
-  color: var(--gold);
+  border-color: var(--maroon);
+  color: var(--maroon);
 }
 
 .btn-outline:hover {
-  background: var(--gold);
+  background: var(--maroon);
   color: #fff;
+  border-color: var(--maroon);
+  box-shadow: 0 8px 22px var(--maroon-glow);
 }
 
 /* =========================================================
@@ -214,8 +222,8 @@ section {
 
 .pill {
   display: inline-block;
-  background: var(--gold-soft);
-  color: var(--gold);
+  background: var(--maroon-soft);
+  color: var(--maroon);
   padding: 3px 10px;
   border-radius: 999px;
   font-size: 11px;
