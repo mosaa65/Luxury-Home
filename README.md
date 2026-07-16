@@ -41,7 +41,8 @@
 1. تأكد من تثبيت XAMPP أو أي بيئة PHP محلية.
 2. ضع مجلد المشروع داخل `htdocs` أو مجلد www في XAMPP.
 3. شغّل Apache من لوحة تحكم XAMPP.
-4. افتح المتصفح وادخل `http://localhost/nasaq-contracting/`.
+4. افتح المتصفح وادخل `http://localhost/Luxury-Home
+/`.
 
 ## ملاحظات
 
