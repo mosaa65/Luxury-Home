@@ -24,7 +24,7 @@ if (!isset($pageExtraJs))     $pageExtraJs     = "";
     <meta name="robots" content="index, follow, max-image-preview:large">
 
     <!-- رابط قانوني لكل صفحة (مفيد لمحركات البحث) -->
-    <link rel="canonical" href="https://nasq.gt.tc<?php echo htmlspecialchars(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)); ?>">
+    <link rel="canonical" href="https://luxuryhomeco.netlify.app<?php echo htmlspecialchars(parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH)); ?>">
 
     <!-- أيقونة وشعار الموقع -->
 
